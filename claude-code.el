@@ -366,7 +366,7 @@ this history by adding `claude-code-command-history' to
 `savehist-additional-variables'.")
 
 ;;;; Key bindings
-;;;###autoload (autoload 'claude-code-command-map "claude-code")
+;;;###autoload (autoload 'claude-code-command-map "claude-code" nil t)
 (defvar claude-code-command-map
   (let ((map (make-sparse-keymap)))
     (define-key map (kbd "/") 'claude-code-slash-commands)
